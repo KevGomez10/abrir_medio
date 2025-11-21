@@ -1,0 +1,1 @@
+Este codigo te abre muchas carpetas al mismo tiempo basicamente 
